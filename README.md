@@ -1,8 +1,13 @@
-# SPIFFEBook — Tradução pt-BR de *Solving the Bottom Turtle*
+# SPIFFEBook — Traduções de *Solving the Bottom Turtle*
 
-Tradução para **português brasileiro (pt-BR)** do livro ***Solving the Bottom
-Turtle — a SPIFFE Way to Establish Trust in Your Infrastructure via Universal
-Identity***, a principal obra de referência sobre **SPIFFE** e **SPIRE**.
+Traduções do livro ***Solving the Bottom Turtle — a SPIFFE Way to Establish
+Trust in Your Infrastructure via Universal Identity***, a principal obra de
+referência sobre **SPIFFE** e **SPIRE**, em:
+
+- 🇧🇷 **Português brasileiro (pt-BR)** — idioma padrão do site;
+- 🌎 **Espanhol latino-americano (es)** — *español latinoamericano*.
+
+Use o **seletor de idioma** no topo do site para alternar entre as versões.
 
 > ⚠️ **Projeto de tradução não oficial.** Esta é uma obra derivada, traduzida
 > de forma independente. Não é endossada nem revisada pelos autores originais,
@@ -10,10 +15,11 @@ Identity***, a principal obra de referência sobre **SPIFFE** e **SPIRE**.
 
 ## 📖 Ler online
 
-A tradução está publicada para **leitura online**, capítulo a capítulo, via
-**ReadTheDocs**:
+As traduções estão publicadas para **leitura online**, capítulo a capítulo, via
+**ReadTheDocs**, com seletor de idioma (pt-BR / es):
 
-**➡️ <https://spiffebook.readthedocs.io/>**
+**➡️ <https://spiffebook.readthedocs.io/>** (pt-BR) ·
+**<https://spiffebook.readthedocs.io/es/>** (español)
 
 Capítulos:
 
