@@ -1,0 +1,45 @@
+name: "🌐 Correção de tradução / Corrección de traducción"
+description: "Reportar um erro ou melhoria de tradução. / Reportar un error o mejora de traducción."
+title: "[tradução] "
+labels: ["tradução"]
+body:
+  - type: dropdown
+    id: idioma
+    attributes:
+      label: "Idioma / Idioma"
+      description: "A qual versão se refere? / ¿A qué versión se refiere?"
+      options:
+        - "Português (pt-BR)"
+        - "Español (es)"
+        - "Ambos / Ambos"
+    validations:
+      required: true
+  - type: input
+    id: local
+    attributes:
+      label: "Capítulo / seção — Capítulo / sección"
+      description: "Ex.: Cap. 3, seção 'Conceitos de Identidade' / Ej.: Cap. 3, sección '...'"
+      placeholder: "Cap. X — seção / sección ..."
+    validations:
+      required: true
+  - type: textarea
+    id: trecho
+    attributes:
+      label: "Trecho atual / Fragmento actual"
+      description: "Copie o texto como está hoje. / Copie el texto tal como está hoy."
+    validations:
+      required: true
+  - type: textarea
+    id: sugestao
+    attributes:
+      label: "Sugestão / Sugerencia"
+      description: "Como deveria ficar? / ¿Cómo debería quedar?"
+    validations:
+      required: true
+  - type: textarea
+    id: contexto
+    attributes:
+      label: "Contexto / justificativa (opcional)"
+      description: "Referência ao original em inglês, glossário, etc. / Referencia al original en inglés, glosario, etc."
+    validations:
+      required: false

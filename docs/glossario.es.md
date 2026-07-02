@@ -1,1 +1,1 @@
---8<-- "GLOSSARIO.md"
+--8<-- "GLOSSARIO_ES.md"

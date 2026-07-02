@@ -19,25 +19,30 @@ original é licenciada.
 
 ## Declaração de modificações (obrigatória pela CC BY 4.0)
 
-> **Esta obra foi MODIFICADA.** O conteúdo original em inglês foi **traduzido
-> para o português brasileiro (pt-BR)**. Podem ter ocorrido adaptações de
-> formatação, diagramação e notas de tradução. Esta tradução é **independente
-> e não oficial**, não sendo endossada nem revisada pelos autores originais.
+> **Esta obra foi MODIFICADA.** O conteúdo original em inglês foi **traduzido**
+> para dois idiomas neste repositório:
 >
-> Quaisquer erros ou imprecisões introduzidos pela tradução são de
+> - **Português brasileiro (pt-BR)** — idioma padrão do site;
+> - **Espanhol latino-americano (es)** — *español latinoamericano*.
+>
+> Podem ter ocorrido adaptações de formatação, diagramação e notas de tradução.
+> Estas traduções são **independentes e não oficiais**, não sendo endossadas
+> nem revisadas pelos autores originais.
+>
+> Quaisquer erros ou imprecisões introduzidos pelas traduções são de
 > responsabilidade do(s) tradutor(es) deste repositório, e não dos autores
 > originais.
 
-## Tradução
+## Traduções
 
-- **Idioma:** Português brasileiro (pt-BR)
-- **Tradutor(es):** Aslan Carlos <!-- ajuste/adicione conforme necessário -->
-- **Licença desta tradução:** CC BY 4.0 (a mesma da obra original)
+- **Idiomas:** Português brasileiro (pt-BR) e Espanhol latino-americano (es)
+- **Tradutor(es):** Aslan Carlos M. Ramos <!-- ajuste/adicione conforme necessário -->
+- **Licença destas traduções:** CC BY 4.0 (a mesma da obra original)
 
-## Como atribuir ao reutilizar esta tradução
+## Como atribuir ao reutilizar estas traduções
 
 Ao compartilhar ou adaptar este material, inclua um crédito como:
 
-> Tradução pt-BR de *“Solving the Bottom Turtle”* (autores originais — ver acima),
-> licenciada sob CC BY 4.0. Tradução por Aslan Carlos. Obra modificada (traduzida
-> do inglês). Original: https://spiffe.io/book/
+> Tradução (pt-BR / es) de *“Solving the Bottom Turtle”* (autores originais — ver
+> acima), licenciada sob CC BY 4.0. Tradução por Aslan Carlos M. Ramos. Obra
+> modificada (traduzida do inglês). Original: https://spiffe.io/book/

@@ -8,12 +8,27 @@ O versionamento é da *tradução*, não da obra original (cuja edição é 2020
 ## [Não lançado]
 
 ### Adicionado
+- **Versão em espanhol latino-americano (es)** de todo o livro e das páginas do
+  projeto, em arquivos `*.es.md` (2026-07-02).
+- Estrutura **bilíngue (i18n)** no MkDocs via plugin `mkdocs-static-i18n`
+  (modo *suffix*), com **seletor de idioma** e `nav_translations` para es.
+- Glossário de tradução em espanhol (`GLOSSARIO_ES.md`).
+- Site de **leitura online** (MkDocs + tema Material) publicado no ReadTheDocs,
+  com o livro em capítulos.
+- Referências `[n]` convertidas em *footnotes* Markdown.
 - Estrutura inicial do repositório (licença CC BY 4.0, atribuição, glossário,
   guia de contribuição).
-- Configuração de Git LFS para o PDF do livro.
+
+### Alterado
+- Idioma padrão do site permanece **pt-BR**, preservando as URLs existentes; o
+  espanhol é publicado sob `/es/`.
+- Home e README passaram a focar na **leitura online** em vez do download do PDF.
+
+### Removido
+- Download direto do PDF na página inicial (o conteúdo agora é lido online).
 
 <!--
 ## [1.0.0] - AAAA-MM-DD
 ### Adicionado
-- Primeira versão completa da tradução pt-BR (PDF).
+- Primeira versão marcada da tradução (pt-BR + es).
 -->

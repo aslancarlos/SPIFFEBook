@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "📖 Obra original (Solving the Bottom Turtle)"
+    url: https://spiffe.io/book/
+    about: "Referência canônica em inglês. / Referencia canónica en inglés."
+  - name: "🐢 Projeto SPIFFE/SPIRE"
+    url: https://spiffe.io
+    about: "Documentação oficial do SPIFFE e SPIRE. / Documentación oficial de SPIFFE y SPIRE."

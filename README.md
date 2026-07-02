@@ -38,6 +38,10 @@ Complementos: [Notas de Tradução](docs/livro/notas-traducao.md) ·
 [Sobre Zero, a Tartaruga](docs/livro/sobre-zero.md) ·
 [Glossário do livro](docs/livro/glossario.md) · [Epílogo](docs/livro/epilogo.md)
 
+> 🌎 **Versão em espanhol (es):** os mesmos capítulos estão em
+> `docs/livro/*.es.md` e publicados em
+> <https://spiffebook.readthedocs.io/es/>.
+
 ## 📖 Sobre a obra
 
 | | |
@@ -46,7 +50,7 @@ Complementos: [Notas de Tradução](docs/livro/notas-traducao.md) ·
 | **Autores originais** | Daniel Feldman, Emily Fox, Evan Gilman, Ian Haken, Frederick Kautz, Umair Khan, Max Lambrecht, Agustín Martínez Fayó, Eli Nesterov, Andrés Vega, Michael Wardrop, Brandon Lum |
 | **Original em** | <https://spiffe.io/book/> |
 | **Licença** | Creative Commons Attribution 4.0 International (CC BY 4.0) |
-| **Idioma desta tradução** | Português (pt-BR) |
+| **Idiomas desta tradução** | Português (pt-BR, padrão) · Español latino-americano (es) |
 | **Tradução** | Aslan Carlos M. Ramos |
 | **Status** | 🚧 Em andamento |
 
@@ -57,12 +61,23 @@ A documentação é gerada com **[MkDocs](https://www.mkdocs.org/)** (tema
 automaticamente pelo ReadTheDocs (configuração em
 [`.readthedocs.yml`](./.readthedocs.yml) e [`mkdocs.yml`](./mkdocs.yml)).
 
+**Site bilíngue (i18n).** O suporte a idiomas usa o plugin
+[`mkdocs-static-i18n`](https://ultrabug.github.io/mkdocs-static-i18n/) no modo
+*suffix*:
+
+- **pt-BR é o idioma padrão** → arquivos `docs/**/nome.md` (URLs em `/`);
+- **es** → arquivos irmãos `docs/**/nome.es.md` (URLs em `/es/`);
+- as imagens em [`docs/livro/media/`](./docs/livro/media) são **compartilhadas**
+  pelos dois idiomas;
+- os rótulos da navegação em espanhol vêm de `nav_translations` no `mkdocs.yml`;
+- um **seletor de idioma** aparece no topo do site.
+
 Para visualizar localmente:
 
 ```bash
 pip install -r docs_requirements.txt
 mkdocs serve
-# abra http://127.0.0.1:8000
+# abra http://127.0.0.1:8000  (pt-BR)  e  http://127.0.0.1:8000/es/  (español)
 ```
 
 > A fonte editável original (texto/diagramação) **não é distribuída** neste
@@ -80,8 +95,9 @@ estão em **[NOTICE.md](./NOTICE.md)** — leitura obrigatória ao reutilizar.
 ## 🤝 Contribuindo
 
 Correções de tradução, revisão e padronização de terminologia são bem-vindas.
-Veja **[CONTRIBUTING.md](./CONTRIBUTING.md)** e o **[GLOSSARIO.md](./GLOSSARIO.md)**
-(terminologia EN → pt-BR para manter consistência).
+Veja **[CONTRIBUTING.md](./CONTRIBUTING.md)** e os glossários de terminologia:
+**[GLOSSARIO.md](./GLOSSARIO.md)** (EN → pt-BR) e
+**[GLOSSARIO_ES.md](./GLOSSARIO_ES.md)** (EN → es).
 
 ## 📚 Recursos sobre SPIFFE/SPIRE
 
