@@ -23,3 +23,6 @@ Thumbs.db
 /book/
 /_book/
 node_modules/
+
+# Saída de build do MkDocs
+/site/

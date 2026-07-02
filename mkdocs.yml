@@ -1,5 +1,5 @@
-site_name: SPIFFE e SPIRE - Tradução PT-BR
-site_description: Tradução completa em português brasileiro do livro "Solving the Bottom Turtle"
+site_name: SPIFFE e SPIRE - Traduções
+site_description: Traduções do livro "Solving the Bottom Turtle" em português brasileiro e espanhol latino-americano
 site_author: Aslan Carlos M. Ramos
 site_url: https://spiffebook.readthedocs.io/
 repo_url: https://github.com/aslancarlos/SPIFFEBook
@@ -33,8 +33,9 @@ theme:
         name: Modo claro
 
   features:
-    - navigation.instant
-    - navigation.instant.prefetch
+    # navigation.instant foi removido: é incompatível com o seletor de idioma
+    # (language switcher) do plugin i18n, que precisa de recarga de página para
+    # apontar para a mesma página no outro idioma.
     - navigation.tracking
     - navigation.tabs
     - navigation.top
@@ -70,11 +71,52 @@ markdown_extensions:
 # Plugins
 plugins:
   - search:
-      lang: pt
+      lang:
+        - pt
+        - es
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: pt
+          default: true
+          name: Português (BR)
+          build: true
+          site_name: "SPIFFE e SPIRE — Tradução PT-BR"
+        - locale: es
+          name: Español (LatAm)
+          build: true
+          site_name: "SPIFFE y SPIRE — Traducción ES"
+          nav_translations:
+            Início: Inicio
+            O Livro: El Libro
+            Notas de Tradução: Notas de Traducción
+            "Sobre Zero, a Tartaruga": "Sobre Zero, la Tortuga"
+            "1. História e Motivação para o SPIFFE": "1. Historia y Motivación para SPIFFE"
+            "2. Benefícios": "2. Beneficios"
+            "3. Conceitos Gerais de Identidade": "3. Conceptos Generales de Identidad"
+            "4. Introdução aos Conceitos SPIFFE e SPIRE": "4. Introducción a los Conceptos SPIFFE y SPIRE"
+            "5. Antes de Começar": "5. Antes de Comenzar"
+            "6. Projetando uma Implantação SPIRE": "6. Diseñando una Implementación de SPIRE"
+            "7. Integrando com Outros": "7. Integrando con Otros"
+            "8. Usando Identidades SPIFFE para Informar a Autorização": "8. Usando Identidades SPIFFE para Informar la Autorización"
+            "9. Comparando SPIFFE com Outras Tecnologias": "9. Comparando SPIFFE con Otras Tecnologías"
+            "10. Histórias de Profissionais": "10. Historias de Profesionales"
+            "Glossário (do livro)": "Glosario (del libro)"
+            Epílogo: Epílogo
+            Projeto: Proyecto
+            "Glossário de Tradução (EN → pt-BR)": "Glosario de Traducción (EN → ES)"
+            Como Contribuir: Cómo Contribuir
+            Atribuição e Licença: Atribución y Licencia
+            Changelog: Changelog
+            Sobre: Acerca de
   - minify:
       minify_html: true
 
-# Navigation structure
+# Navigation structure (pt-BR é o idioma padrão; o espanhol é gerado
+# automaticamente a partir dos arquivos .es.md + nav_translations acima)
 nav:
   - Início: index.md
   - O Livro:
@@ -101,7 +143,7 @@ nav:
 
 # Copyright
 copyright: >
-  Copyright © 2024. Tradução em português por Aslan Carlos M. Ramos.
+  Copyright © 2024. Traduções por Aslan Carlos M. Ramos.
   Obra original "Solving the Bottom Turtle" © 2020 pela CNCF.
   Licenciado sob Creative Commons Attribution 4.0 International.
 
