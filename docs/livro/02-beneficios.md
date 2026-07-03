@@ -44,8 +44,7 @@ A auditabilidade na implementação SPIRE garante que identidades que executam a
 
 Outro requisito comum de conformidade é imposto pelo Regulamento Geral de Proteção de Dados (GDPR), que exige que os dados da União Europeia (UE) residam inteiramente na UE, sem transitar ou ser processados por entidades fora de sua jurisdição. Com múltiplas raízes de confiança, organizações globais podem garantir que entidades da UE se comuniquem apenas com outras entidades da UE.
 
-### \
-Equipe de especialistas
+### Equipe de especialistas
 
 Garantir que as equipes de desenvolvimento, segurança e operações estejam equipadas com o conhecimento e a experiência certos para lidar adequadamente com sistemas sensíveis à segurança continua sendo um desafio significativo. As empresas precisam ser capazes de contratar desenvolvedores com conjuntos de habilidades baseados em padrões, reduzindo o tempo de onboarding e melhorando o time-to-market com menor risco.
 

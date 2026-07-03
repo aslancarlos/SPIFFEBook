@@ -35,5 +35,3 @@ La mayoría de las implementaciones de service mesh incluyen mecanismos de auten
 ## Overlay Networks
 
 Las redes overlay simulan una red unificada para servicios en múltiples plataformas, usando conceptos de red estándar, como direcciones IP y tablas de enrutamiento. Las implementaciones más recientes tienen funciones de autenticación, pero generalmente no atestan la identidad de los servicios antes de permitir conexiones — dependiendo de un certificado preexistente. SPIFFE es complementario, proporcionando certificados atestados para nodos de overlay networks.
-
-<table style="width:99%;">
