@@ -110,6 +110,19 @@ copyright: >
 
 # Extra configuration
 extra:
+  analytics:
+    provider: google
+    property: G-1PR07EH84G
+  consent:
+    title: Cookies
+    description: >-
+      Usamos cookies para reconocer sus visitas y medir la audiencia de esta
+      documentación. Con su consentimiento, nos ayuda a mejorarla. Los datos de
+      navegación son anónimos y puede cambiar su elección en cualquier momento.
+    actions:
+      - accept
+      - reject
+      - manage
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/aslancarlos/SPIFFEBook
