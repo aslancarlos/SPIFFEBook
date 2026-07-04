@@ -9,9 +9,10 @@ O versionamento é da *tradução*, não da obra original (cuja edição é 2020
 
 ### Adicionado
 - **Versão em espanhol latino-americano (es)** de todo o livro e das páginas do
-  projeto, em arquivos `*.es.md` (2026-07-02).
-- Estrutura **bilíngue (i18n)** no MkDocs via plugin `mkdocs-static-i18n`
-  (modo *suffix*), com **seletor de idioma** e `nav_translations` para es.
+  projeto (2026-07-02).
+- Estrutura de **site por idioma** (traduções nativas do ReadTheDocs): árvores
+  `docs/pt/` e `docs/es/`, configs `mkdocs.yml` e `mkdocs.es.yml`, publicadas em
+  `/pt-br/` e `/es/` como projetos RTD vinculados.
 - Glossário de tradução em espanhol (`GLOSSARIO_ES.md`).
 - Site de **leitura online** (MkDocs + tema Material) publicado no ReadTheDocs,
   com o livro em capítulos.

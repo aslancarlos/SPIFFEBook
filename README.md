@@ -7,7 +7,8 @@ referência sobre **SPIFFE** e **SPIRE**, em:
 - 🇧🇷 **Português brasileiro (pt-BR)** — idioma padrão do site;
 - 🌎 **Espanhol latino-americano (es)** — *español latinoamericano*.
 
-Use o **seletor de idioma** no topo do site para alternar entre as versões.
+Cada idioma é um site independente, ligados como **traduções nativas do
+ReadTheDocs** — use o seletor de idioma do RTD para alternar entre eles.
 
 > ⚠️ **Projeto de tradução não oficial.** Esta é uma obra derivada, traduzida
 > de forma independente. Não é endossada nem revisada pelos autores originais,
@@ -16,31 +17,30 @@ Use o **seletor de idioma** no topo do site para alternar entre as versões.
 ## 📖 Ler online
 
 As traduções estão publicadas para **leitura online**, capítulo a capítulo, via
-**ReadTheDocs**, com seletor de idioma (pt-BR / es):
+**ReadTheDocs**:
 
-**➡️ <https://spiffebook.readthedocs.io/>** (pt-BR) ·
+**➡️ <https://spiffebook.readthedocs.io/pt-br/>** (pt-BR) ·
 **<https://spiffebook.readthedocs.io/es/>** (español)
 
-Capítulos:
+Capítulos (fonte em português — `docs/pt/livro/`):
 
-1. [História e Motivação para o SPIFFE](docs/livro/01-historia-e-motivacao.md)
-2. [Benefícios](docs/livro/02-beneficios.md)
-3. [Conceitos Gerais de Identidade](docs/livro/03-conceitos-de-identidade.md)
-4. [Introdução aos Conceitos SPIFFE e SPIRE](docs/livro/04-introducao-spiffe-spire.md)
-5. [Antes de Começar](docs/livro/05-antes-de-comecar.md)
-6. [Projetando uma Implantação SPIRE](docs/livro/06-projetando-implantacao-spire.md)
-7. [Integrando com Outros](docs/livro/07-integrando-com-outros.md)
-8. [Usando Identidades SPIFFE para Informar a Autorização](docs/livro/08-informar-autorizacao.md)
-9. [Comparando SPIFFE com Outras Tecnologias](docs/livro/09-comparando-tecnologias.md)
-10. [Histórias de Profissionais](docs/livro/10-historias-de-profissionais.md)
+1. [História e Motivação para o SPIFFE](docs/pt/livro/01-historia-e-motivacao.md)
+2. [Benefícios](docs/pt/livro/02-beneficios.md)
+3. [Conceitos Gerais de Identidade](docs/pt/livro/03-conceitos-de-identidade.md)
+4. [Introdução aos Conceitos SPIFFE e SPIRE](docs/pt/livro/04-introducao-spiffe-spire.md)
+5. [Antes de Começar](docs/pt/livro/05-antes-de-comecar.md)
+6. [Projetando uma Implantação SPIRE](docs/pt/livro/06-projetando-implantacao-spire.md)
+7. [Integrando com Outros](docs/pt/livro/07-integrando-com-outros.md)
+8. [Usando Identidades SPIFFE para Informar a Autorização](docs/pt/livro/08-informar-autorizacao.md)
+9. [Comparando SPIFFE com Outras Tecnologias](docs/pt/livro/09-comparando-tecnologias.md)
+10. [Histórias de Profissionais](docs/pt/livro/10-historias-de-profissionais.md)
 
-Complementos: [Notas de Tradução](docs/livro/notas-traducao.md) ·
-[Sobre Zero, a Tartaruga](docs/livro/sobre-zero.md) ·
-[Glossário do livro](docs/livro/glossario.md) · [Epílogo](docs/livro/epilogo.md)
+Complementos: [Notas de Tradução](docs/pt/livro/notas-traducao.md) ·
+[Sobre Zero, a Tartaruga](docs/pt/livro/sobre-zero.md) ·
+[Glossário do livro](docs/pt/livro/glossario.md) · [Epílogo](docs/pt/livro/epilogo.md)
 
 > 🌎 **Versão em espanhol (es):** os mesmos capítulos estão em
-> `docs/livro/*.es.md` e publicados em
-> <https://spiffebook.readthedocs.io/es/>.
+> `docs/es/livro/` e publicados em <https://spiffebook.readthedocs.io/es/>.
 
 ## 📖 Sobre a obra
 
@@ -57,27 +57,35 @@ Complementos: [Notas de Tradução](docs/livro/notas-traducao.md) ·
 ## 🛠️ Como é construído o site
 
 A documentação é gerada com **[MkDocs](https://www.mkdocs.org/)** (tema
-*Material*) a partir dos arquivos em [`docs/`](./docs) e publicada
-automaticamente pelo ReadTheDocs (configuração em
-[`.readthedocs.yml`](./.readthedocs.yml) e [`mkdocs.yml`](./mkdocs.yml)).
+*Material*) e publicada pelo **ReadTheDocs** usando **traduções nativas**: cada
+idioma é um **site independente**, com sua própria árvore de conteúdo e config.
 
-**Site bilíngue (i18n).** O suporte a idiomas usa o plugin
-[`mkdocs-static-i18n`](https://ultrabug.github.io/mkdocs-static-i18n/) no modo
-*suffix*:
+**Estrutura por idioma:**
 
-- **pt-BR é o idioma padrão** → arquivos `docs/**/nome.md` (URLs em `/`);
-- **es** → arquivos irmãos `docs/**/nome.es.md` (URLs em `/es/`);
-- as imagens em [`docs/livro/media/`](./docs/livro/media) são **compartilhadas**
-  pelos dois idiomas;
-- os rótulos da navegação em espanhol vêm de `nav_translations` no `mkdocs.yml`;
-- um **seletor de idioma** aparece no topo do site.
+| Idioma | Conteúdo | Config MkDocs | Config RTD | URL |
+|---|---|---|---|---|
+| 🇧🇷 pt-BR | [`docs/pt/`](./docs/pt) | [`mkdocs.yml`](./mkdocs.yml) | [`.readthedocs.yml`](./.readthedocs.yml) | `/pt-br/` |
+| 🌎 es | [`docs/es/`](./docs/es) | [`mkdocs.es.yml`](./mkdocs.es.yml) | [`.readthedocs-es.yaml`](./.readthedocs-es.yaml) | `/es/` |
+
+- No ReadTheDocs há **dois projetos ligados**: o principal (pt-br) e a tradução
+  (es). O RTD adiciona o seletor de idioma nativo entre eles.
+- O projeto `es` aponta para `.readthedocs-es.yaml` no campo *"Path for
+  .readthedocs.yaml file"* das configurações do RTD.
+- As **imagens** ficam versionadas apenas em [`docs/pt/livro/media/`](./docs/pt/livro/media);
+  o build do espanhol as **copia** (via `pre_build` no `.readthedocs-es.yaml`),
+  evitando duplicá-las no Git.
 
 Para visualizar localmente:
 
 ```bash
 pip install -r docs_requirements.txt
-mkdocs serve
-# abra http://127.0.0.1:8000  (pt-BR)  e  http://127.0.0.1:8000/es/  (español)
+
+# pt-BR
+mkdocs serve -f mkdocs.yml            # http://127.0.0.1:8000
+
+# es (copie as imagens uma vez, como faz o build do RTD)
+cp -r docs/pt/livro/media docs/es/livro/media
+mkdocs serve -f mkdocs.es.yml         # http://127.0.0.1:8000
 ```
 
 > A fonte editável original (texto/diagramação) **não é distribuída** neste

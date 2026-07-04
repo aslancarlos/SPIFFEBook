@@ -1,0 +1,26 @@
+# Configuração do ReadTheDocs para a TRADUÇÃO EM ESPANHOL (projeto vinculado).
+# No projeto/tradução "es" do RTD, defina em Settings o campo
+# "Path for .readthedocs.yaml file" como: .readthedocs-es.yaml
+# https://docs.readthedocs.io/en/stable/config-file/v2.html
+
+version: 2
+
+build:
+  os: ubuntu-24.04
+  tools:
+    python: "3.13"
+  jobs:
+    # As imagens ficam versionadas apenas na árvore pt (docs/pt/livro/media).
+    # Aqui são copiadas para a árvore es antes do build, evitando duplicá-las no git.
+    pre_build:
+      - cp -r docs/pt/livro/media docs/es/livro/media
+
+# Build com MkDocs usando a configuração do espanhol
+mkdocs:
+  configuration: mkdocs.es.yml
+  fail_on_warning: false
+
+# Dependências Python (as mesmas do site pt)
+python:
+  install:
+    - requirements: docs_requirements.txt

@@ -26,3 +26,6 @@ node_modules/
 
 # Saída de build do MkDocs
 /site/
+
+# Imagens do site em espanhol: copiadas da árvore pt no build (não versionadas)
+/docs/es/livro/media/
