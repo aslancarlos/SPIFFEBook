@@ -9,10 +9,12 @@ on:
     - cron: "0 6 * * 1" # toda segunda-feira, 06:00 UTC
   workflow_dispatch: {}
 
-# Permissões mínimas: ler dados de tráfego (administration) e gravar os CSVs.
+# O GITHUB_TOKEN não tem acesso à API de tráfego (requer permissão de
+# Administration, indisponível para o token padrão). Por isso este workflow usa
+# o secret TRAFFIC_TOKEN (um PAT) para ler o tráfego. O contents:write é para
+# commitar os CSVs de volta ao repositório.
 permissions:
   contents: write
-  administration: read
 
 concurrency:
   group: traffic-archive
@@ -26,11 +28,10 @@ jobs:
 
       - name: Coletar e arquivar tráfego
         env:
-          # Usa o GITHUB_TOKEN (com administration:read). Se por algum motivo o
-          # token padrão não tiver acesso ao tráfego, defina o secret
-          # TRAFFIC_TOKEN (PAT com escopo repo / Administration:read) que ele
-          # será usado no lugar.
-          GH_TOKEN: ${{ secrets.TRAFFIC_TOKEN || github.token }}
+          # Requer o secret TRAFFIC_TOKEN: um PAT com acesso de leitura ao
+          # tráfego deste repositório (fine-grained com "Administration:
+          # Read-only", ou classic com escopo "repo").
+          GH_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
           REPO: ${{ github.repository }}
         run: python3 .github/scripts/archive_traffic.py
 
