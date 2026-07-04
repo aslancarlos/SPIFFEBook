@@ -1,21 +1,26 @@
-# ReadTheDocs Configuration File — site em PORTUGUÊS (pt-BR), projeto principal.
-# A tradução em espanhol usa .readthedocs-es.yaml (projeto/tradução vinculada).
+# ReadTheDocs Configuration File — usado pelos DOIS projetos (pt-BR e es).
 # https://docs.readthedocs.io/en/stable/config-file/v2.html
+#
+# Como os dois projetos (principal pt-br + tradução es) compartilham o mesmo
+# repositório e o mesmo arquivo de config, escolhemos qual site construir pela
+# variável READTHEDOCS_LANGUAGE que o RTD define por projeto:
+#   - projeto es  (language=es)     -> mkdocs.es.yml  (docs/es)
+#   - projeto pt  (language=pt-br)  -> mkdocs.yml     (docs/pt)
 
 version: 2
 
-# Build environment
 build:
   os: ubuntu-24.04
   tools:
     python: "3.13"
-
-# Build documentation with MkDocs
-mkdocs:
-  configuration: mkdocs.yml
-  fail_on_warning: false
-
-# Python dependencies needed to build the docs
-python:
-  install:
-    - requirements: docs_requirements.txt
+  commands:
+    - pip install -r docs_requirements.txt
+    - |
+      if [ "$READTHEDOCS_LANGUAGE" = "es" ]; then
+        echo "Building Spanish site (mkdocs.es.yml)";
+        cp -r docs/pt/livro/media docs/es/livro/media;
+        mkdocs build -f mkdocs.es.yml -d "$READTHEDOCS_OUTPUT/html";
+      else
+        echo "Building Portuguese site (mkdocs.yml)";
+        mkdocs build -f mkdocs.yml -d "$READTHEDOCS_OUTPUT/html";
+      fi

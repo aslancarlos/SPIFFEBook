@@ -62,18 +62,19 @@ idioma é um **site independente**, com sua própria árvore de conteúdo e conf
 
 **Estrutura por idioma:**
 
-| Idioma | Conteúdo | Config MkDocs | Config RTD | URL |
-|---|---|---|---|---|
-| 🇧🇷 pt-BR | [`docs/pt/`](./docs/pt) | [`mkdocs.yml`](./mkdocs.yml) | [`.readthedocs.yml`](./.readthedocs.yml) | `/pt-br/` |
-| 🌎 es | [`docs/es/`](./docs/es) | [`mkdocs.es.yml`](./mkdocs.es.yml) | [`.readthedocs-es.yaml`](./.readthedocs-es.yaml) | `/es/` |
+| Idioma | Conteúdo | Config MkDocs | URL |
+|---|---|---|---|
+| 🇧🇷 pt-BR | [`docs/pt/`](./docs/pt) | [`mkdocs.yml`](./mkdocs.yml) | `/pt-br/` |
+| 🌎 es | [`docs/es/`](./docs/es) | [`mkdocs.es.yml`](./mkdocs.es.yml) | `/es/` |
 
 - No ReadTheDocs há **dois projetos ligados**: o principal (pt-br) e a tradução
   (es). O RTD adiciona o seletor de idioma nativo entre eles.
-- O projeto `es` aponta para `.readthedocs-es.yaml` no campo *"Path for
-  .readthedocs.yaml file"* das configurações do RTD.
+- Ambos os projetos compartilham o mesmo [`.readthedocs.yml`](./.readthedocs.yml),
+  que escolhe qual site construir pela variável `READTHEDOCS_LANGUAGE` definida
+  pelo RTD em cada projeto (`es` → `mkdocs.es.yml`; caso contrário → `mkdocs.yml`).
 - As **imagens** ficam versionadas apenas em [`docs/pt/livro/media/`](./docs/pt/livro/media);
-  o build do espanhol as **copia** (via `pre_build` no `.readthedocs-es.yaml`),
-  evitando duplicá-las no Git.
+  o build do espanhol as **copia** no próprio `.readthedocs.yml`, evitando
+  duplicá-las no Git.
 
 Para visualizar localmente:
 
