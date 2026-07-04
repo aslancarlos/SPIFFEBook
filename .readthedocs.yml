@@ -1,4 +1,5 @@
-# ReadTheDocs Configuration File
+# ReadTheDocs Configuration File — site em PORTUGUÊS (pt-BR), projeto principal.
+# A tradução em espanhol usa .readthedocs-es.yaml (projeto/tradução vinculada).
 # https://docs.readthedocs.io/en/stable/config-file/v2.html
 
 version: 2

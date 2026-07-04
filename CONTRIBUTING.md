@@ -15,21 +15,23 @@ Obrigado pelo interesse em melhorar as traduções! Este é um projeto de
 - Ajustes de formatação/diagramação
 - Novas traduções de idioma (fale conosco em uma issue antes de começar)
 
-## Estrutura dos arquivos (i18n)
+## Estrutura dos arquivos (um site por idioma)
 
-O site é bilíngue via plugin `mkdocs-static-i18n` no modo *suffix*:
+Cada idioma é um site MkDocs independente, com sua própria árvore de conteúdo,
+config e navegação (ligados como traduções nativas no ReadTheDocs):
 
-| Idioma | Arquivo | URL |
-|---|---|---|
-| pt-BR (padrão) | `docs/livro/01-historia-e-motivacao.md` | `/livro/01-...` |
-| es | `docs/livro/01-historia-e-motivacao.es.md` | `/es/livro/01-...` |
+| Idioma | Conteúdo | Config | URL |
+|---|---|---|---|
+| pt-BR | `docs/pt/livro/01-historia-e-motivacao.md` | `mkdocs.yml` | `/pt-br/livro/01-...` |
+| es | `docs/es/livro/01-historia-e-motivacao.md` | `mkdocs.es.yml` | `/es/livro/01-...` |
 
-- Cada página em espanhol é o **arquivo irmão com sufixo `.es.md`**.
-- As **imagens** em `docs/livro/media/` são compartilhadas — não duplique.
+- Os capítulos têm o **mesmo nome de arquivo** nas duas árvores (`docs/pt/…` e
+  `docs/es/…`) — só muda o conteúdo/idioma.
+- As **imagens** ficam apenas em `docs/pt/livro/media/`; o build do espanhol as
+  copia automaticamente. **Não** versione `docs/es/livro/media/`.
 - Ao corrigir um trecho, verifique se a **mesma correção** se aplica ao arquivo
-  do outro idioma.
-- Os **rótulos de navegação** em espanhol ficam em `nav_translations`, no
-  [`mkdocs.yml`](./mkdocs.yml).
+  correspondente do outro idioma.
+- A **navegação** de cada idioma é definida no seu respectivo `mkdocs*.yml`.
 
 ## Como contribuir
 
@@ -42,7 +44,9 @@ O site é bilíngue via plugin `mkdocs-static-i18n` no modo *suffix*:
 
    ```bash
    pip install -r docs_requirements.txt
-   mkdocs build --strict
+   mkdocs build --strict -f mkdocs.yml       # pt-BR
+   cp -r docs/pt/livro/media docs/es/livro/media
+   mkdocs build --strict -f mkdocs.es.yml    # es
    ```
 
 ## Regras importantes

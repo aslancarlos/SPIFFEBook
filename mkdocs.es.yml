@@ -1,0 +1,115 @@
+# Configuración del sitio en ESPAÑOL (es).
+# Traducción vinculada al proyecto principal (pt-BR) vía ReadTheDocs Translations.
+# El sitio en portugués usa mkdocs.yml.
+site_name: SPIFFE y SPIRE — Traducción ES
+site_description: Traducción al español latinoamericano del libro "Solving the Bottom Turtle"
+site_author: Aslan Carlos M. Ramos
+site_url: https://spiffebook.readthedocs.io/es/
+repo_url: https://github.com/aslancarlos/SPIFFEBook
+repo_name: aslancarlos/SPIFFEBook
+edit_uri: edit/main/docs/es/
+
+docs_dir: docs/es
+
+# Theme configuration
+theme:
+  name: material
+  language: es
+
+  palette:
+    # Light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue
+      accent: light blue
+      toggle:
+        icon: material/brightness-7
+        name: Modo oscuro
+
+    # Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue
+      accent: light blue
+      toggle:
+        icon: material/brightness-4
+        name: Modo claro
+
+  features:
+    - navigation.instant
+    - navigation.instant.prefetch
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.top
+    - navigation.expand
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+
+# Extensions
+markdown_extensions:
+  - admonition
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      use_pygments: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.details
+  - pymdownx.snippets:
+      base_path:
+        - .
+      check_paths: true
+  - tables
+  - footnotes
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+# Plugins
+plugins:
+  - search:
+      lang: es
+  - minify:
+      minify_html: true
+
+# Navigation structure (es)
+nav:
+  - Inicio: index.md
+  - El Libro:
+      - Notas de Traducción: livro/notas-traducao.md
+      - Sobre Zero, la Tortuga: livro/sobre-zero.md
+      - 1. Historia y Motivación para SPIFFE: livro/01-historia-e-motivacao.md
+      - 2. Beneficios: livro/02-beneficios.md
+      - 3. Conceptos Generales de Identidad: livro/03-conceitos-de-identidade.md
+      - 4. Introducción a los Conceptos SPIFFE y SPIRE: livro/04-introducao-spiffe-spire.md
+      - 5. Antes de Comenzar: livro/05-antes-de-comecar.md
+      - 6. Diseñando una Implementación de SPIRE: livro/06-projetando-implantacao-spire.md
+      - 7. Integrando con Otros: livro/07-integrando-com-outros.md
+      - 8. Usando Identidades SPIFFE para Informar la Autorización: livro/08-informar-autorizacao.md
+      - 9. Comparando SPIFFE con Otras Tecnologías: livro/09-comparando-tecnologias.md
+      - 10. Historias de Profesionales: livro/10-historias-de-profissionais.md
+      - Glosario (del libro): livro/glossario.md
+      - Epílogo: livro/epilogo.md
+  - Proyecto:
+      - Glosario de Traducción (EN → ES): glossario.md
+      - Cómo Contribuir: contribuindo.md
+      - Atribución y Licencia: atribuicao.md
+      - Changelog: changelog.md
+      - Acerca de: sobre.md
+
+# Copyright
+copyright: >
+  Copyright © 2024. Traducción al español por Aslan Carlos M. Ramos.
+  Obra original "Solving the Bottom Turtle" © 2020 por la CNCF.
+  Licenciado bajo Creative Commons Attribution 4.0 International.
+
+# Extra configuration
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/aslancarlos/SPIFFEBook
