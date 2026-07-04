@@ -1,0 +1,47 @@
+name: Arquivar tráfego do GitHub
+
+# O tráfego nativo do GitHub (views/clones/referrers/paths) só cobre 14 dias.
+# Este workflow arquiva os dados semanalmente em CSVs versionados (pasta traffic/),
+# preservando o histórico de longo prazo. Também pode ser rodado manualmente.
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # toda segunda-feira, 06:00 UTC
+  workflow_dispatch: {}
+
+# Permissões mínimas: ler dados de tráfego (administration) e gravar os CSVs.
+permissions:
+  contents: write
+  administration: read
+
+concurrency:
+  group: traffic-archive
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Coletar e arquivar tráfego
+        env:
+          # Usa o GITHUB_TOKEN (com administration:read). Se por algum motivo o
+          # token padrão não tiver acesso ao tráfego, defina o secret
+          # TRAFFIC_TOKEN (PAT com escopo repo / Administration:read) que ele
+          # será usado no lugar.
+          GH_TOKEN: ${{ secrets.TRAFFIC_TOKEN || github.token }}
+          REPO: ${{ github.repository }}
+        run: python3 .github/scripts/archive_traffic.py
+
+      - name: Commit dos dados (se houver mudanças)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add traffic/
+          if git diff --cached --quiet; then
+            echo "Sem mudanças no tráfego."
+          else
+            git commit -m "chore(traffic): snapshot semanal de tráfego do GitHub"
+            git push
+          fi
