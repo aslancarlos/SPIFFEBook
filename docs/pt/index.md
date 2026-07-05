@@ -7,6 +7,7 @@ Infrastructure via Universal Identity***, a principal obra de referência sobre
 
 [:material-book-open-variant: Começar a ler](livro/notas-traducao.md){ .md-button .md-button--primary }
 [:material-numeric-1-box: Ir ao Capítulo 1](livro/01-historia-e-motivacao.md){ .md-button }
+[:material-file-pdf-box: Baixar PDF (pt-BR)](https://github.com/aslancarlos/SPIFFEBook/releases/download/v1.0-pt-br/SPIFFE-Book_pt-br.pdf){ .md-button }
 
 !!! warning "Projeto de tradução não oficial"
     Esta é uma obra derivada, traduzida de forma independente. **Não é
