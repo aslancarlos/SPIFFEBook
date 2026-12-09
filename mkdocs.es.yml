@@ -126,3 +126,6 @@ extra:
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/aslancarlos/SPIFFEBook
+    - icon: fontawesome/solid/graduation-cap
+      link: https://academy.machineidentitysecurity.com
+      name: Machine Identity Academy

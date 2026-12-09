@@ -32,6 +32,11 @@ Os autores originais e a declaração completa de modificações estão em
 > Aslan Carlos. Obra modificada (traduzida do inglês).
 > Original: <https://spiffe.io/book/>
 
+## Leitura complementar
+
+- [Machine Identity Academy](https://academy.machineidentitysecurity.com): conteúdo aberto sobre identidade de máquinas e workloads (SPIFFE, gestão de segredos, PKI, agentes de IA) em português, inglês e espanhol.
+- [The Secret Lives of Identity](https://thesecretlivesofidentity.com/): visualizações interativas de conceitos de identidade de workloads, começando pelo SPIFFE (em inglês).
+
 ## Contribuições
 
 Correções e melhorias são bem-vindas — veja [Como Contribuir](contribuindo.md).
